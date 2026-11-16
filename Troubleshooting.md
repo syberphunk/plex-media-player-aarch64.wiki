@@ -41,6 +41,22 @@ instead. See [Hardware decoding](Hardware-decoding).
 Remove the app and its remote first, then install again. See
 [Reinstalling](Reinstalling-and-other-ways-to-install#reinstalling).
 
+## Reporting a problem
+
+1. In **Plex Media Player settings**, turn on **Keep extra logs and pictures**
+   in the **Diagnostics** section.
+2. Close Plex, start it again from Steam and make the problem happen.
+3. In **Diagnostics**, choose **Save a problem report**. The report is saved to
+   your Downloads folder. Tick **Include pictures in the report** only if the
+   problem is with how the picture looks; the pictures show what was playing.
+4. Open the report and check it before you share it. Server names, addresses,
+   titles and account details are replaced, but Plex logs some free text the
+   report cannot recognise.
+5. [Open an issue](https://github.com/syberphunk/plex-media-player-aarch64/issues/new),
+   say what you did and what happened, and attach the report and any
+   screenshots.
+6. Turn **Keep extra logs and pictures** off again.
+
 ## Finding the logs
 
 1. In **Plex Media Player settings**, turn on **Keep extra logs and pictures**
